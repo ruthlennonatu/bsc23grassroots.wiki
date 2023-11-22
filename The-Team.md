@@ -74,7 +74,12 @@ Jobs involved:
 ---
 
 ### Performance Testing - Mark and Jing Ming
+The main purpose of performance testing is to ensure our pipeline can perform as best as possible with no issues. Locust is the performance tool we will be using. Locust is an open-source load testing tool that gauges the number of concurrent users a system can handle.
 
+Jobs involved
+-Creating a GitHub action
+-creating a locust file
+-getting a report
 
 ### Cloud Technologies - Pratik and Juliane 
 
