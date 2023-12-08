@@ -1,8 +1,8 @@
-**## What is training and awareness for data protection and regulations?**
+## What is training and awareness for data protection and regulations?
 
 Training and awareness for data protection and regulations involve educating programmers about privacy rules and legal requirements to ensure they understand and comply with data protection laws.
 
-**## Some points the project should adhere too and be aware of.**
+## Some points the project should adhere too and be aware of.
 
 1. Obtain Parental Consent: Always seek explicit consent from parents or legal guardians before collecting any personal data from children.
 
