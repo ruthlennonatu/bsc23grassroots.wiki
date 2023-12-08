@@ -6,7 +6,7 @@ This document outlines the branching strategy to be used in our version control 
 
 ## Branch Descriptions
 
-### Master Branch
+### Main Branch
 
 - **Purpose**: Serves as the main branch where the source code always reflects a production-ready state.
 - **Usage**: Only updated from hotfix branches and release branches to ensure stability.
