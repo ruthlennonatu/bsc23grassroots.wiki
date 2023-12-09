@@ -23,7 +23,7 @@ Jobs involved:
 - Creating a GitHub action to run the unit tests
 
 ---
-### Automatic documentation - Mahjabin 
+### Automatic Documentation - Mahjabin 
 
 The main purpose of this is to automatically create API documentation HTML that we can just host on our GitHub repo or website if we have one. 
 
@@ -32,9 +32,10 @@ We as a team need to follow the standard comment practices for this to work.
 Jobs involved:
 - Creating an action that will produce HTML code (This assumes code is commented with [PEP8](https://peps.python.org/pep-0257/) standard)
 - Host that HTML code somewhere (GitHub Pages or custom URL)
+- We will be using MKDoc for this
 
 ---
-### Security and code linting - Pratik and Faran
+### Security and Linting - Pratik and Faran
 
 The main purpose of this is to ensure we don't have any code that is know to be insecure. Either how connections are made or we have **secret tokens** publicly available. **It is important not have secrets seen publicly, because it's like storing your email and password publicly**
 
