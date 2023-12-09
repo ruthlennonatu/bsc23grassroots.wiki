@@ -1,4 +1,4 @@
-# Version Control Branching Strategy Documentation
+# Version Control Branching Strategy
 
 ## Overview
 
