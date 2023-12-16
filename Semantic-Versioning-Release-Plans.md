@@ -6,8 +6,8 @@ The semantic version policies on the [semver](https://semver.org) website serve 
 
 This would like:
 
-0.1.0 - first pre-release patch
-0.1.1 - fixing a bug for the pre-release
-0.2.0 - adding a new feature (eg. YouTube shorts)
-1.0.0 - Full release, no longer compatible with the pre-release 
-2.0.0 - Changes are so significant that it's a different peace of software 
+* 0.1.0 - First pre-release patch
+* 0.1.1 - Fixing a bug for the pre-release
+* 0.2.0 - Adding a new feature (eg. YouTube shorts)
+* 1.0.0 - Full release, no longer compatible with the pre-release 
+* 2.0.0 - Changes are so significant that it's a different peace of software 
